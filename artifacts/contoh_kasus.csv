@@ -1,0 +1,4 @@
+nama_contoh,id,diagnosis_sebenarnya,texture_worst,concave points_mean,smoothness_worst,radius_worst,symmetry_worst
+Contoh jinak yang jelas,865137,Jinak,15.97,0.02623,0.1548,12.82,0.3016
+Contoh tidak pasti,855138,Ganas,26.02,0.05439,0.161,15.53,0.2807
+Contoh ganas yang jelas,8610404,Ganas,24.56,0.06638,0.15,19.77,0.265

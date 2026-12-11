@@ -1,0 +1,7 @@
+zona,n kasus,% dari semua,n ganas,n jinak,% ganas dalam zona,himpunan
+🟢 Cenderung jinak,271,59.6,3,268,1.1,latih_OOF
+🟡 Tidak pasti / evaluasi lanjutan,24,5.3,10,14,41.7,latih_OOF
+🔴 Cenderung ganas,160,35.2,157,3,98.1,latih_OOF
+🟢 Cenderung jinak,68,59.6,1,67,1.5,uji
+🟡 Tidak pasti / evaluasi lanjutan,9,7.9,4,5,44.4,uji
+🔴 Cenderung ganas,37,32.5,37,0,100.0,uji

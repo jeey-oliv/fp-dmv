@@ -1,0 +1,6 @@
+fitur,label,koefisien_standar,odds_ratio_per_1SD
+radius_worst,Radius (terburuk),3.35225059611407,28.56695402530955
+concave points_mean,Titik cekung (rata-rata),2.0858237776609077,8.051221166769757
+texture_worst,Tekstur (terburuk),1.4111583533127225,4.100702716584012
+symmetry_worst,Simetri (terburuk),0.5292326883289161,1.6976291980396798
+smoothness_worst,Kehalusan (terburuk),0.4428778274761498,1.5571820778554126

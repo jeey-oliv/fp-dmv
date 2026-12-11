@@ -1,0 +1,296 @@
+{
+  "proyek": "Klasifikasi massa payudara jinak vs ganas (WDBC) — Final Project Data Mining dan Visualisasi",
+  "dibuat": "2026-12-10 09:30",
+  "versi": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "seed": 42,
+  "features": [
+    "texture_worst",
+    "concave points_mean",
+    "smoothness_worst",
+    "radius_worst",
+    "symmetry_worst"
+  ],
+  "all_features": [
+    "radius_mean",
+    "texture_mean",
+    "perimeter_mean",
+    "area_mean",
+    "smoothness_mean",
+    "compactness_mean",
+    "concavity_mean",
+    "concave points_mean",
+    "symmetry_mean",
+    "fractal_dimension_mean",
+    "radius_se",
+    "texture_se",
+    "perimeter_se",
+    "area_se",
+    "smoothness_se",
+    "compactness_se",
+    "concavity_se",
+    "concave points_se",
+    "symmetry_se",
+    "fractal_dimension_se",
+    "radius_worst",
+    "texture_worst",
+    "perimeter_worst",
+    "area_worst",
+    "smoothness_worst",
+    "compactness_worst",
+    "concavity_worst",
+    "concave points_worst",
+    "symmetry_worst",
+    "fractal_dimension_worst"
+  ],
+  "feature_labels": {
+    "radius_mean": "Radius (rata-rata)",
+    "texture_mean": "Tekstur (rata-rata)",
+    "perimeter_mean": "Keliling (perimeter) (rata-rata)",
+    "area_mean": "Luas (area) (rata-rata)",
+    "smoothness_mean": "Kehalusan (rata-rata)",
+    "compactness_mean": "Kekompakan (rata-rata)",
+    "concavity_mean": "Cekungan (concavity) (rata-rata)",
+    "concave points_mean": "Titik cekung (rata-rata)",
+    "symmetry_mean": "Simetri (rata-rata)",
+    "fractal_dimension_mean": "Dimensi fraktal (rata-rata)",
+    "radius_se": "Radius (galat baku)",
+    "texture_se": "Tekstur (galat baku)",
+    "perimeter_se": "Keliling (perimeter) (galat baku)",
+    "area_se": "Luas (area) (galat baku)",
+    "smoothness_se": "Kehalusan (galat baku)",
+    "compactness_se": "Kekompakan (galat baku)",
+    "concavity_se": "Cekungan (concavity) (galat baku)",
+    "concave points_se": "Titik cekung (galat baku)",
+    "symmetry_se": "Simetri (galat baku)",
+    "fractal_dimension_se": "Dimensi fraktal (galat baku)",
+    "radius_worst": "Radius (terburuk)",
+    "texture_worst": "Tekstur (terburuk)",
+    "perimeter_worst": "Keliling (perimeter) (terburuk)",
+    "area_worst": "Luas (area) (terburuk)",
+    "smoothness_worst": "Kehalusan (terburuk)",
+    "compactness_worst": "Kekompakan (terburuk)",
+    "concavity_worst": "Cekungan (concavity) (terburuk)",
+    "concave points_worst": "Titik cekung (terburuk)",
+    "symmetry_worst": "Simetri (terburuk)",
+    "fractal_dimension_worst": "Dimensi fraktal (terburuk)"
+  },
+  "label_map": {
+    "0": "Jinak",
+    "1": "Ganas"
+  },
+  "model": {
+    "nama": "Logistic Regression",
+    "kalibrasi": "isotonic",
+    "hyperparameter": {
+      "clf__C": 1,
+      "clf__class_weight": "balanced"
+    },
+    "dilatih_pada": "data latih saja (80%)"
+  },
+  "thresholds": {
+    "t_low": 0.06220039812657976,
+    "t_high": 0.8905
+  },
+  "targets": {
+    "sensitivitas_zona_hijau": 0.98,
+    "presisi_zona_merah": 0.98
+  },
+  "zone_text": {
+    "hijau": "Cenderung tumor jinak",
+    "kuning": "Tidak pasti — perlu evaluasi lanjutan",
+    "merah": "Cenderung tumor ganas"
+  },
+  "zone_color": {
+    "hijau": "#2a9d8f",
+    "kuning": "#f4a261",
+    "merah": "#d1495b"
+  },
+  "n_flag": 2,
+  "min_contrib": 0.3,
+  "iso_threshold": -0.11878053550214963,
+  "valid_ranges": {
+    "radius_mean": [
+      6.981,
+      28.11
+    ],
+    "texture_mean": [
+      9.71,
+      39.28
+    ],
+    "perimeter_mean": [
+      43.79,
+      188.5
+    ],
+    "area_mean": [
+      143.5,
+      2501.0
+    ],
+    "smoothness_mean": [
+      0.053,
+      0.163
+    ],
+    "compactness_mean": [
+      0.019,
+      0.345
+    ],
+    "concavity_mean": [
+      0.0,
+      0.427
+    ],
+    "concave points_mean": [
+      0.0,
+      0.201
+    ],
+    "symmetry_mean": [
+      0.106,
+      0.304
+    ],
+    "fractal_dimension_mean": [
+      0.05,
+      0.097
+    ],
+    "radius_se": [
+      0.112,
+      2.873
+    ],
+    "texture_se": [
+      0.36,
+      4.885
+    ],
+    "perimeter_se": [
+      0.757,
+      21.98
+    ],
+    "area_se": [
+      6.802,
+      542.2
+    ],
+    "smoothness_se": [
+      0.002,
+      0.031
+    ],
+    "compactness_se": [
+      0.002,
+      0.135
+    ],
+    "concavity_se": [
+      0.0,
+      0.396
+    ],
+    "concave points_se": [
+      0.0,
+      0.053
+    ],
+    "symmetry_se": [
+      0.008,
+      0.079
+    ],
+    "fractal_dimension_se": [
+      0.001,
+      0.03
+    ],
+    "radius_worst": [
+      7.93,
+      36.04
+    ],
+    "texture_worst": [
+      12.02,
+      49.54
+    ],
+    "perimeter_worst": [
+      50.41,
+      251.2
+    ],
+    "area_worst": [
+      185.2,
+      4254.0
+    ],
+    "smoothness_worst": [
+      0.071,
+      0.223
+    ],
+    "compactness_worst": [
+      0.027,
+      1.058
+    ],
+    "concavity_worst": [
+      0.0,
+      1.252
+    ],
+    "concave points_worst": [
+      0.0,
+      0.291
+    ],
+    "symmetry_worst": [
+      0.156,
+      0.664
+    ],
+    "fractal_dimension_worst": [
+      0.055,
+      0.208
+    ]
+  },
+  "metrik_uji_ambang_0.5": {
+    "n_uji": 114,
+    "recall_ganas": 0.9285714285714286,
+    "recall_CI95": [
+      0.8099028671147483,
+      0.9754100364488272
+    ],
+    "spesifisitas": 0.9722222222222222,
+    "spesifisitas_CI95": [
+      0.9042564183109327,
+      0.9923491385338594
+    ],
+    "presisi": 0.9512195121951219,
+    "akurasi": 0.956140350877193,
+    "f2": 0.9330143540669856,
+    "roc_auc": 0.9953703703703703,
+    "roc_auc_CI95": [
+      0.9866608587196821,
+      1.0
+    ],
+    "pr_auc": 0.9926357372785944,
+    "brier": 0.026922097701265166,
+    "TP": 39,
+    "FN": 3,
+    "FP": 2,
+    "TN": 70
+  },
+  "keselamatan_zona": {
+    "latih_oof": {
+      "n_ganas": 170,
+      "ganas_di_hijau": 3,
+      "jinak_di_merah": 3,
+      "n_merah": 160,
+      "persen_kuning": 5.274725274725275
+    },
+    "uji": {
+      "n_ganas": 42,
+      "ganas_di_hijau": 1,
+      "jinak_di_merah": 0,
+      "n_merah": 37,
+      "persen_kuning": 7.894736842105263
+    }
+  },
+  "prevalensi_pada_data": {
+    "jinak": 357,
+    "ganas": 212,
+    "catatan": "Proporsi pada dataset ini bukan angka kejadian di populasi."
+  },
+  "model_comparison_best_F2": "Logistic Regression",
+  "disclaimer": "Dashboard ini adalah proyek akademik berbasis data publik. Hasilnya bukan diagnosis dan tidak menggantikan pemeriksaan oleh tenaga medis.",
+  "terminologi": {
+    "jinak": "Tumor jinak (benign), bukan kanker",
+    "ganas": "Tumor ganas (malignant) / kanker",
+    "tidak_pasti": "Tidak pasti / perlu evaluasi lanjutan",
+    "keluaran_model": "Prediksi / estimasi probabilitas, bukan diagnosis"
+  }
+}
